@@ -7,3 +7,19 @@ En PHP, la requête est représentée par des variables globales ($_GET, $_POST,
 
 La première étape vers un meilleur code est probablement d'utiliser une approche orientée objet ; C'est l'objectif principal du composant Symfony HttpFoundation : remplacer les variables globales et fonctions PHP par défaut par une couche orientée objet.
 
+## Utilisation du composant HttpFoundation
+```php
+use Symfony\Component\HttpFoundation\Request;
+use Symfony\Component\HttpFoundation\Response;
+
+// Créer un objet Request basé sur les variables globales PHP actuelles.
+$request = Request::createFromGlobals();
+
+// Récupération d'un paramètre présent dans l'url
+$name = $request->query->get('name', 'word');  // === $name = $_GET['name'] ?? 'world';
+
+// Création d'une nouvelle réponse HTTP
+$response = new Response();
+
+$response->headers->set('Content-type', 'text/html; charset=utf-8'); // === header('Content-type: text/html; charset=utf-8 ');
+```
