@@ -20,4 +20,5 @@ Ceci dans le but de mieux comprendre comment fonctionne un Framework, et de déc
 - Protéger les données des attaques XSS grâce à htmlspecialchars.
 
 ### Bundles
-- __PHPUnit__ - Réaliser des tests `composer require phpunit/phpunit --dev`
+- __PHPUnit__ -  `composer require phpunit/phpunit --dev` - Réaliser des tests
+- __http-foundation__ -  `composer require symfony/http-foundation` - Remplace les variables globales et fonctions PHP par défaut par une couche orientée objet
