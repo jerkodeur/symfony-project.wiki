@@ -12,5 +12,12 @@ Ceci dans le but de mieux comprendre comment fonctionne un Framework, et de déc
 - Expérimenter la création d'un framework pour le fun
 - Refactoriser une application ancienne/existante qui nécessite une bonne dose de bonnes pratiques de développement Web récentes;
 
-### Fonctionalités
-- La partie contrôleur du framework Symfony.
+### Fonctionnalités
+- Initialisation du fichier de configuration _composer.json_ | [Voir la documentation](https://getcomposer.org/doc/03-cli.md#init)  
+- Réalisation de tests unitaires avec phpunit
+
+### Sécurité
+- Protéger les données des attaques XSS grâce à htmlspecialchars.
+
+### Bundles
+- __PHPUnit__ - Réaliser des tests `composer require phpunit/phpunit --dev`
