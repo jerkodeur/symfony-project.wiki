@@ -8,7 +8,8 @@ En PHP, la requête est représentée par des variables globales ($_GET, $_POST,
 La première étape vers un meilleur code est probablement d'utiliser une approche orientée objet ; C'est l'objectif principal du composant Symfony HttpFoundation : remplacer les variables globales et fonctions PHP par défaut par une couche orientée objet.
 
 ## Utilisation du composant Symfony HttpFoundation
-Le composant Symfony HttpFoundation permet d'écrire un code meilleur et plus testable  
+Le composant Symfony HttpFoundation permet d'écrire un code meilleur et plus testable.  
+Il permet également d'écrire du code plus rapidement car de nombreux problèmes quotidiens ont déjà été résolus.  
 [Documentation officielle](https://symfony.com/doc/current/components/http_foundation.html) 
 ```php
 use Symfony\Component\HttpFoundation\Request;
