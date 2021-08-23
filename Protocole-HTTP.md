@@ -22,4 +22,10 @@ $name = $request->query->get('name', 'word');  // === $name = $_GET['name'] ?? '
 $response = new Response();
 
 $response->headers->set('Content-type', 'text/html; charset=utf-8'); // === header('Content-type: text/html; charset=utf-8 ');
+
+// On définit le contenu à renvoyer au client
+$response->setContent(sprintf('Hello %s', htmlspecialchars($name, ENT_QUOTES, 'UTF-8')));
+
+// La méthode send() renvoie l'objet Response au client (elle génère d'abord les en-têtes HTTP suivis du contenu).
+$response->send();
 ```
