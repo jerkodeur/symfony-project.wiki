@@ -10,3 +10,7 @@ symfony server:start --no-tls `Démarrer le serveur de Symfony en mode sécuris�
 symfony server:start --no-tls -d `Idem mais tourne en arrière plan`  
 symfony server:status `Voir l'état du serveur`  
 symfony server:stop `Arrête le serveur`
+
+## PHP
+[printf](https://www.php.net/manual/fr/function.printf.php)(string $format, mixed ...$values): int `Affiche une chaîne de caractères formatée`  
+[sprintf](https://www.php.net/manual/fr/function.sprintf.php)(string $format, mixed ...$values): string `Retourne une chaîne formatée, avec le format format, en utilisant les arguments args.`  
