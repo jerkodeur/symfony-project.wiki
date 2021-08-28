@@ -14,3 +14,4 @@ symfony server:stop `Arrête le serveur`
 ## PHP
 [printf](https://www.php.net/manual/fr/function.printf.php)(string $format, mixed ...$values): int `Affiche une chaîne de caractères formatée`  
 [sprintf](https://www.php.net/manual/fr/function.sprintf.php)(string $format, mixed ...$values): string `Retourne une chaîne formatée, avec le format format, en utilisant les arguments args.`  
+[pathinfo](https://www.php.net/manual/fr/function.pathinfo.php)(string $path, int $flags = PATHINFO_ALL): array|string) `Retourne des informations sur le chemin path, sous forme de chaine ou de tableau associatif`
