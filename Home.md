@@ -8,7 +8,7 @@ Ceci dans le but de mieux comprendre comment fonctionne un Framework, et de déc
 
 ### Pourquoi créer son propre framework ?
 - Pour en savoir plus sur l'architecture de bas niveau des frameworks Web modernes en général et sur les composants internes du framework Symfony full-stack en particulier
-- Pour créer un cadre adapté à vos besoins très spécifiques
+- Pour créer un cadre adapté à des besoins très spécifiques
 - Expérimenter la création d'un framework pour le fun
 - Refactoriser une application ancienne/existante qui nécessite une bonne dose de bonnes pratiques de développement Web récentes;
 
