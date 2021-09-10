@@ -88,7 +88,7 @@ $matcher->match('/not-found');
 [⬆️ Haut de la page](#top)
 
 <a name="refacto"></a>
-## Refactorisation de notre framework.php
+## Refactorisation de notre framework
 Nous pouvons dorénavant nous servir du composent `Routing` pour optimiser le code de notre page d'index
 <a name="deplacer-les-routes-vers-un-nouveau-fichier"></a>
 ### Déplacer les routes vers un nouveau fichier
