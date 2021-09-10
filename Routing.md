@@ -2,7 +2,7 @@
 ## Table des matières
 - [Gestion des routes avec Symfony](#gestion-des-routes-avec-symfony)
   * [L'url Matcher](#urlmatcher)
-- [Refactorisation de notre framework.php](#refacto)
+- [Refactorisation de notre framework](#refacto)
   * [Déplacer les routes vers un nouveau fichier](#deplacer-les-routes-vers-un-nouveau-fichier)
 - [Routing et gestion des erreurs](#routing-et-gestion-des-erreurs)
 - [Bénéfices](#pros)
