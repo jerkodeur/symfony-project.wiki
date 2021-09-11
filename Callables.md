@@ -1,4 +1,7 @@
-<a name="top></a>
+<a name="top"></a>
+__Les callables sont des fonctions de rappel, qui vont contenir du code et que l'on peut appeler si besoin sous forme de variable.
+Les objets, fonctions sont nottament des callables.__
+
 [Documentation php.net](https://www.php.net/manual/fr/language.types.callable.php)
 
 ## Table des matières
