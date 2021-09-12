@@ -138,5 +138,5 @@ $response->send();
 ## <a name="pros">Bénéfices</a>
 Nous avons maintenant une séparation claire entre la configuration (tout ce qui est spécifique à notre application dans routes.php) et le framework (le code générique qui alimente notre application dans index.php).
 
-Avec moins de 30 lignes de code, nous avons un nouveau framework, plus puissant et plus flexible que le précédent.
+Avec moins de 30 lignes de code, nous avons un nouveau framework, plus puissant et plus flexible que le précédent.  
 [⬆️ Haut de la page](#top)
