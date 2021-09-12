@@ -1,8 +1,9 @@
 # Table des matières
 - [[Documentation]]
-  - [[Protocole HTTP]]
-  - [[Front Controller]]
-  - [[Routing]]
+  1. [[Protocole HTTP]]
+  2. [[Front Controller]]
+  3. [[Routing]]
+  4. [[Le controlleur]]
 - [[Dépendances]]
 - [[Commandes]]
 - [[PHP]]
