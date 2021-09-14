@@ -4,7 +4,7 @@
   2. [[Front Controller]]
   3. [[Routing]]
   4. [[Le contrôleur]]
-  5. [[Les resolvers]] 
+  5. [[Les resolveurs]] 
 - [[Dépendances]]
 - [[Commandes]]
 - [[PHP]]
