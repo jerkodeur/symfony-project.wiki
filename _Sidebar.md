@@ -5,6 +5,7 @@
   3. [[Routing]]
   4. [[Le contrôleur]]
   5. [[Les resolvers]] 
+     - [controllerResolver](#les-resolvers#controllerResolver)
 - [[Dépendances]]
 - [[Commandes]]
 - [[PHP]]
