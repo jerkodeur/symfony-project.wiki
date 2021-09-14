@@ -1,5 +1,5 @@
 # Table des matières
-## - [[Documentation]]
+## [[Documentation]]
   1. [[Protocole HTTP]]
   2. [[Front Controller]]
   3. [[Routing]]
@@ -7,7 +7,7 @@
   5. [[Les resolvers]] 
      - [controllerResolver](Les-resolvers#controllerResolver)
      - [argumentResolver](Les-resolvers#argumentResolver)
-- [[Dépendances]]
-- [[Commandes]]
-- [[PHP]]
+## [[Dépendances]]
+## [[Commandes]]
+## [[PHP]]
   - [[Callables]]
