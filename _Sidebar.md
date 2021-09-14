@@ -3,7 +3,7 @@
   1. [[Protocole HTTP]]
   2. [[Front Controller]]
   3. [[Routing]]
-  4. [[Le controlleur]]
+  4. [[Le contrôleur]]
 - [[Dépendances]]
 - [[Commandes]]
 - [[PHP]]
